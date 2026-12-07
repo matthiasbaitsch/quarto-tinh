@@ -14,21 +14,11 @@ Bestimmen Sie den Mittelwert der beiden Messwerte und tragen Sie die Ergebnisse 
 
 Hinweis: Der Mittelwert ist $\bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i$.
 
-::: {.tinh-scaffold}
 | Größe                    | Wert |
 |--------------------------|-----:|
 | Summe $\sum x_i$         |      |
 | Anzahl $n$               |      |
 | Mittelwert $\bar{x}$     |      |
-:::
-
-::: {.tinh-solution}
-| Größe                    |                       Wert |
-|--------------------------|---------------------------:|
-| Summe $\sum x_i$         | \SI{1947.1}{\milli\metre}  |
-| Anzahl $n$               |                          2 |
-| Mittelwert $\bar{x}$     | \SI{973.55}{\milli\metre}  |
-:::
 :::
 
 ::: {#exr-pinguine}

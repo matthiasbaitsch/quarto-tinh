@@ -25,9 +25,25 @@
   `numbering.typ` und `orange-book.lua` weiterverwenden. Aussehen etwa wie KOMA scrreprt: schlichte Titelseite mit
   Logo, Teilseite nur mit „Teil I“ und Titel, Kapitel auf neuer Seite mit Nummer und Titel ohne Rahmen und
   Farbflächen, Kopfzeile mit Kapitel und Seitenzahl. Danach das eingebettete orange-book-Paket entfernen.
-- [ ]  Informatik auf `tinh-notebook` umstellen, wie numPDE.
-- [ ]  Mathe B auf `tinh-notebook` umstellen, wie numPDE.
+- [X]  Informatik auf `tinh-notebook` umstellen, wie numPDE. Entfällt, loi-moi macht die Notebooks.
+- [X]  Mathe B auf `tinh-notebook` umstellen, wie numPDE. Entfällt, loi-moi macht die Notebooks.
 - [X]  numPDE: `\newcommand`-Blöcke in den beiden Aufgaben entfernen (Makros jetzt in `tinh-macros`).
+- [X]  Lösung und Gerüst aus tinh entfernen, das macht jetzt loi-moi (`.lm-solution`, `.lm-scaffold`): Filter
+  `solution-scaffold.lua` in `tinh-common`, Variablen `tinh-target` und `tinh-solution-task`, Klassen
+  `.tinh-solution`, `.tinh-scaffold`, `.tinh-work`, Extension `tinh-notebook` (falls loi-moi die Notebooks ganz
+  übernimmt), Beispiele `examples/notebook-*.qmd` und `examples/assignments-solution.qmd`, README und `_quarto.yml`.
+  Erst wenn kein Projekt sie mehr verwendet; die Punkte „Informatik/Mathe B auf `tinh-notebook` umstellen“ entfallen
+  dann. Projekte umstellen (Quellen auf loi-moi, Lernpfad-Skript ohne `tinh-notebook`, CLAUDE.md):
+  - [X]  numMat: `skripte/make-learning-path.jl` (Notebooks zu Folien), Aufgaben ab 07 in `_aufgaben/` (alte Form),
+    `_geparkt/massepunkte/_aufgaben/` (geparkt, mit `_` am Anfang, bleibt in alter Form)
+  - [X]  numPDE: `skripte/make-learning-path.jl`, `bausteine/*/folien/projekt/notebook.qmd`
+  - [X]  Mathe B: Beschreibung in `bausteine/bcd-bausteine-montieren/README.md` (Submodul entfernt)
+  - [X]  Informatik: nichts gefunden, geprüft
+- [ ]  Definitionen aus den `_metadata.yml` der Projekte in `tinh-slides` übernehmen: `#notiz(file, page)`,
+  `#vollbild(file)` (schwarzer Rand), Zeilenabstand mehrzeiliger Formeln. Danach in den Projekten entfernen
+  (`make update-extension`):
+  - [ ]  numMat: `bausteine/_metadata.yml`, `lernpfad/folien/_metadata.yml`
+  - [ ]  numPDE: `bausteine/_metadata.yml`, `lernpfad/folien/_metadata.yml`
 - [ ]  `tinh-notes-pdf`: `\fvset{fontsize=\small}` in `tinh-notes.tex` scheitert mit „Undefined control sequence“,
   wenn ein Dokument keinen sichtbaren Code hat, weil Quarto `fancyvrb` dann nicht lädt (z. B. Skript
   `m-dichtekurven-und-normalverteilung` in `bcd-bausteine-statistik`, dort ist der Workflow deshalb abgeschaltet).
