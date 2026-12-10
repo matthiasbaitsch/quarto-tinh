@@ -98,12 +98,19 @@
 #set table(stroke: none)
 #show table: set text(size: 0.75em)
 
+// Tabellen zentriert wie in HTML (Quarto setzt Markdown-Tabellen ohne Titel als bloßes #table), Zellen ohne
+// Ausrichtung (auto) bleiben linksbündig
+#show table: it => align(center, block({ set align(left); it }))
+
 // Abgesetzte Formeln linksbündig, 1em eingerückt
 #show math.equation.where(block: true): set align(left)
 #show math.equation.where(block: true): it => pad(left: 1em, it)
 
 // Text in Code kleiner
 #show raw.where(block: true): set text(size: 0.8em)
+
+// Inline-Code so groß wie der umgebende Text (Typst setzt raw auf 0.8em, 1.25 hebt das auf)
+#show raw.where(block: false): set text(size: 1.25em)
 
 // Überschrift 3 aufrecht
 #show heading.where(level: 3): it => text(style: "normal", it)
