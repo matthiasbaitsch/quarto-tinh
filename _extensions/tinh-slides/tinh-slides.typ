@@ -105,5 +105,9 @@
 #show math.equation.where(block: true): set align(left)
 #show math.equation.where(block: true): it => pad(left: 1em, it)
 
+// Codeblöcke kleiner, Inline-Code bleibt bei Typsts 0.8em. Quarto setzt Codeblöcke als Folge von Inline-raw in
+// einen Kasten (Skylighting), erkennbar nur an dessen Hintergrundfarbe; raw.where(block: true) greift deshalb nicht
+#show block.where(fill: rgb("#f1f3f5")): set text(size: 0.8em)
+
 // Überschrift 3 aufrecht
 #show heading.where(level: 3): it => text(style: "normal", it)
