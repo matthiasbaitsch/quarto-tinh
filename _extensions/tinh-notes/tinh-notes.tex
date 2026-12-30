@@ -8,6 +8,17 @@
 
 \makeindex
 
+% Würfel ⚀ bis ⚅ (für \wurf aus tinh-macros), die Schriften in LaTeX haben die Zeichen nicht
+\usepackage{graphicx}
+\usepackage{fontawesome5}
+\usepackage{newunicodechar}
+\newunicodechar{⚀}{\text{\scalebox{0.8}{\faDiceOne}}}
+\newunicodechar{⚁}{\text{\scalebox{0.8}{\faDiceTwo}}}
+\newunicodechar{⚂}{\text{\scalebox{0.8}{\faDiceThree}}}
+\newunicodechar{⚃}{\text{\scalebox{0.8}{\faDiceFour}}}
+\newunicodechar{⚄}{\text{\scalebox{0.8}{\faDiceFive}}}
+\newunicodechar{⚅}{\text{\scalebox{0.8}{\faDiceSix}}}
+
 % Code etwas kleiner (Codeblöcke sind Verbatim-Umgebungen von fancyvrb, das Quarto lädt)
 \fvset{fontsize=\small}
 

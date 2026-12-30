@@ -72,6 +72,7 @@ Diese Makros gibt es in allen Formaten:
 | `\R`                                               | $\mathbb{R}$                             |
 | `\mmat{a & b \\ c & d}`                            | Matrix in runden Klammern                |
 | `\mtran`                                           | transponiert, $^\top$                    |
+| `\wurf{⚁}{⚀}`, `\wurfgrau{⚁}{⚀}`                   | zwei Würfel, farbig oder grau (in Typst schwarz) |
 
 `\SI{…}{…}` darf auch im Fließtext stehen. Im LaTeX-PDF setzt siunitx die Einheiten, sonst die Extension. Ohne die übrigen tinh-Formate: `filters: [tinh-macros]`.
 
