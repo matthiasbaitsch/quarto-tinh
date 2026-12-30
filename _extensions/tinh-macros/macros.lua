@@ -13,10 +13,10 @@ local macros = read_macros("math.tex")
 if not FORMAT:match("latex") then
   macros = macros .. read_macros("units.tex")
 end
--- \LARGE der Würfel nur in HTML: pandoc kann es nicht nach Typst umsetzen (\color lässt es weg), in LaTeX
--- vergrößert es den Zeilenabstand (Größe dort in tinh-notes.tex)
+-- \lower und \LARGE der Würfel nur in HTML: pandoc kann sie nicht nach Typst umsetzen (\color lässt es weg),
+-- in LaTeX vergrößert \LARGE den Zeilenabstand (Größe und Lage dort in tinh-notes.tex)
 if FORMAT:match("typst") or FORMAT:match("latex") then
-  macros = macros:gsub("\\LARGE", "")
+  macros = macros:gsub("\\lower 0.1em ", ""):gsub("\\LARGE", "")
 end
 
 local names = {}
