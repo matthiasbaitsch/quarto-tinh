@@ -49,3 +49,5 @@
     left=3mm, before upper=\tinhnofloats}
 \fi}
 
+% Abstand zwischen den Zeilen von Abbildungen mit layout (Quarto trennt sie nur mit \newline)
+\AddToHook{env/figure/begin}{\renewcommand{\newline}{\\[1em]}}
