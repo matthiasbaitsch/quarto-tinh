@@ -37,9 +37,12 @@
 \usepackage{float}
 \newcommand{\tinhnofloats}{\floatplacement{table}{H}\floatplacement{figure}{H}}
 \definecolor{tinh-beispiel}{RGB}{233,150,122} % darksalmon
+% Kasten ohne Nummer (::: {.framed}), Aussehen wie bei den Definitionen
+\tcbset{tinh-framed/.style={breakable, colback=black!4, colframe=black, boxrule=1pt, arc=2pt,
+  left=1mm, right=1mm, before upper=\tinhnofloats}}
+\newtcolorbox{tinhframed}{tinh-framed, top=1mm}
 \AtBeginDocument{\ifcsname definition\endcsname
-  \tcolorboxenvironment{definition}{breakable, colback=black!4, colframe=black, boxrule=1pt, arc=2pt,
-    left=1mm, right=1mm, top=0mm, before upper=\tinhnofloats}
+  \tcolorboxenvironment{definition}{tinh-framed, top=0mm}
 \fi
 \ifcsname example\endcsname
   \tcolorboxenvironment{example}{breakable, blanker, borderline west={1.5mm}{0pt}{tinh-beispiel},

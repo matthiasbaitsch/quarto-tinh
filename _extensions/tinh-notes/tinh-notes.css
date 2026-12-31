@@ -25,7 +25,8 @@
   margin-bottom: 1rem;
 }
 
-.definition {
+.definition,
+.framed {
   background-color: WhiteSmoke;
   border-style: solid;
   border-radius: 5px;
@@ -34,7 +35,8 @@
   margin-bottom: 1rem;
 }
 
-.definition > :last-child {
+.definition > :last-child,
+.framed > :last-child {
     margin-bottom: 0 !important;
 }
 
